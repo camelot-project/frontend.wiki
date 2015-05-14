@@ -45,5 +45,6 @@ git stash pop
 
 
 If you get a different error, e.g. "The following untracked working tree files would be overwritten...", again you have two options:
-1. Ditch them - delete the files in question.  Obviously, they will be lost.
-2. `git add` them and then `git commit` those changes.  
+
+ 1. Ditch them - delete the files in question.  Obviously, they will be lost.
+ 2. `git add` them and then `git commit` those changes.  
