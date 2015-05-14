@@ -6,6 +6,8 @@ To get your local copy of "frontend" up to date, do the following:
 
 $ git clone https://git
 
+```
+
  1. Check that your remotes are set up correctly.  Should look like this:
 
 ```
