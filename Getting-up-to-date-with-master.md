@@ -41,3 +41,9 @@ git pull upstream master
 git stash pop
 ```
 `git stash` makes a temporary commit, storing away all of your changes into a commit that's on a "stack" that you can later "pop" from.  
+
+
+
+If you get a different error, e.g. "The following untracked working tree files would be overwritten...", again you have two options:
+1. Ditch them - delete the files in question.  Obviously, they will be lost.
+2. `git add` them and then `git commit` those changes.  
