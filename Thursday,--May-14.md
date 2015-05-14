@@ -8,7 +8,7 @@ Goals in morning:
 
 
 General responsibilities today (before we break things):
-* Diederik, Anna, Steve - merge frontpage changes
+* Diederik, Anna, Steve - merge frontpage changes.  Clean up redundancies introduced during merge (plotting code should not be in `upload_form.py`)
 * Simon - Table merging. Repeat entries
 * Andrea - github table storage
 * Jim - explode simulations in parameter space
