@@ -17,3 +17,5 @@ You will need to remove or rename these directories before you can pull.  Just r
 `git submodule update --init`
 
 If you get another error, like, say, for example, maybe, `fatal: destination path 'database' already exists and is not an empty directory.`.... then do the same as above: delete, retry.
+
+(it might happen again for `uploads`... same deal)
