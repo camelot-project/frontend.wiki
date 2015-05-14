@@ -29,3 +29,14 @@ From github.com:camelot-project/frontend
  * branch            master     -> FETCH_HEAD
 Already up-to-date.
 ```
+
+
+If you encounter a problem like "Your local changes to the following files would be overwritten...", you have options:
+1. Ditch them, completely removing all local changes.  Be cautious about this!  `git reset --hard HEAD` will reset all "tracked" files (those being stored by git) to the latest committed version.
+2. "Stash" them - put the changes aside for a moment so you can recover them later.
+```
+git stash
+git pull upstream master
+git stash pop
+```
+`git stash` makes a temporary commit, storing away all of your changes into a commit that's on a "stack" that you can later "pop" from.  
