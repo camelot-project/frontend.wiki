@@ -3,9 +3,7 @@ To get your local copy of "frontend" up to date, do the following:
  0. To clone for the first time:
 
 ```
-
-$ git clone https://git
-
+$ git clone https://github.com/camelot-project/frontend.wiki.git
 ```
 
  1. Check that your remotes are set up correctly.  Should look like this:
