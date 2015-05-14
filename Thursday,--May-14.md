@@ -5,3 +5,12 @@ Goals in morning:
 - improve table merging
 
 - demonstrate github data table storage
+
+
+General responsibilities today (before we break things):
+* Diederik, Anna, Steve - merge frontpage changes
+* Simon - Table merging. Repeat entries
+* Andrea - github table storage
+* Jim - explode simulations in parameter space
+* Sarolta - Improve validation in query tools
+* Benoit, Eric - clean up plotting and work on embedding interactive plot
