@@ -11,3 +11,9 @@ error: Updating the following directories would lose untracked files in it:
 ```
 
 You will need to remove or rename these directories before you can pull.  Just rename/remove them, then try to pull again.
+
+# AFTER THIS, there is another step #
+
+`git submodule update --init`
+
+If you get another error, like, say, for example, maybe, `fatal: destination path 'database' already exists and is not an empty directory.`.... then do the same as above: delete, retry.
