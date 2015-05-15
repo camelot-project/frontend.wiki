@@ -1,1 +1,3 @@
-This home page is unnecessary.
+The server is running!
+
+https://damp-caverns-2121.herokuapp.com/
