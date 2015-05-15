@@ -2,9 +2,9 @@ Next major milestone = paper. Deadline = 1st September. Journal = MNRAS.
 
 Steps:
  0. Initialise technical setup
-    - Register website name
-    - Get web server up and running
- 1. Alpha testers 
+    - Register website name (Diederik)
+    - Get web server up and running (Leonardo)
+ 1. Alpha testers (Steve to coordinate)
      - ask for feedback by 1st June
      - telecon in the week of the 15th June http://doodle.com/yc5qb545t9igacfz
  2. Beta testers
