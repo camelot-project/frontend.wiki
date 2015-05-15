@@ -1,19 +1,31 @@
 The following steps explain how to merge different data submissions to a single master file.
 
- 1. Move to database folder:
+Move to database folder:
 
 ```
 cd database
 ```
 
- 2. Get the most recent database file:
+Get the most recent database file:
 
 ```
 git fetch
 ```
 
+Check to see what branch you are currently using:
 ```
-git checkout "branch name", where branch name is  
+git branch
+```
+
+Which should display something like:
+```
+* SteveLongmore_2015-05-14T16_46_20.661968
+  master
+```
+
+Checkout "branch name" -- in this example branch name is SteveLongmore_2015-05-14T16_46_20.661968
+```
+git checkout SteveLongmore_2015-05-14T16_46_20.661968
 ```
 
 ```
