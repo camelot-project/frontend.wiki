@@ -11,7 +11,7 @@ Steps:
     - send request 1st July
     - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August, Diederik talk in Heidelberg in July, Steve & Jim present in Zermatt.)
  3. Implement code changes (everyone! will be assigned via github)
- 4. Write paper
+ 4. Write paper (Adam to lead, authorea/overleaf linked to github)
    - First draft, 1st of September
 
 Paper
