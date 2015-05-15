@@ -6,7 +6,7 @@ Steps:
      - telecon in the week of the 15th June
  2. Beta testers
     - send request 1st July
-    - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August)
+    - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August, Diederik talk in Heidelberg in July, Steve & Jim present in Zermatt.)
  3. Implement code changes
  4. Write paper
    - First draft, 1st of September
