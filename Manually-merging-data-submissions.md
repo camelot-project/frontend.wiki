@@ -15,3 +15,5 @@ git add merged_table.ipac
 git commit -m "Merged Diederik's file"
 
 git push
+
+git show origin/master
