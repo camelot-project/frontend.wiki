@@ -56,3 +56,10 @@ Now replace the old "merged_table.ipac" with "new_table.ipac and remove "main_ta
 mv new_table.ipac merged_table.ipac
 rm main_table.ipac
 ```
+
+```
+git status
+git commit -a
+git push
+git merge origin master
+```
