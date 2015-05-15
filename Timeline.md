@@ -1,0 +1,20 @@
+Next major milestone = paper. Deadline = 1st August.
+
+Steps:
+ 1. Alpha testers 
+     - ask for feedback by 1st June
+     - telecon in the week of the 15th June
+
+ 2. Beta testers
+    - send request 1st July
+    - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August)
+
+ 3. Implement code changes
+
+ 4. Write paper
+   - First draft, 1st of September
+
+Paper
+ - explain: new cummunity-curated database
+ - curated database 
+ - outline some potential future science "use cases"
