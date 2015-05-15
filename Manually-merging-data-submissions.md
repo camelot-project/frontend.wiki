@@ -28,9 +28,9 @@ Checkout "branch name" -- in this example branch name is SteveLongmore_2015-05-1
 git checkout SteveLongmore_2015-05-14T16_46_20.661968
 ```
 
-```
+<<<``` Don't think you need this
 git diff
-```
+>>>```
 
 ```
 git merge origin/master
