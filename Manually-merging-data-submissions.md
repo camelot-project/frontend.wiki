@@ -66,13 +66,13 @@ git show origin/master
 
 Adam included this example python code to merge two existing tables.
 ```
-In [22]: from astropy.table import vstack, Table
+from astropy.table import vstack, Table
 
-In [23]: diederiktable = Table.read('merged_table.ipac', format='ascii.ipac')
+diederiktable = Table.read('merged_table.ipac', format='ascii.ipac')
 
-In [24]: maintable = Table.read('main_merged_table.ipac', format='ascii.ipac')
+maintable = Table.read('main_merged_table.ipac', format='ascii.ipac')
 
-In [25]: newtable = vstack([maintable, diederiktable])
+newtable = vstack([maintable, diederiktable])
 
-In [26]: newtable.write('new_table.ipac', format='ascii.ipac')
+newtable.write('new_table.ipac', format='ascii.ipac')
 ```
