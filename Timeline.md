@@ -3,7 +3,7 @@ Next major milestone = paper. Deadline = 1st September. Journal = MNRAS.
 Steps:
  1. Alpha testers 
      - ask for feedback by 1st June
-     - telecon in the week of the 15th June
+     - telecon in the week of the 15th June http://doodle.com/yc5qb545t9igacfz
  2. Beta testers
     - send request 1st July
     - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August, Diederik talk in Heidelberg in July, Steve & Jim present in Zermatt.)
