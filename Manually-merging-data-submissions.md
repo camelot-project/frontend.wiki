@@ -17,3 +17,17 @@ git commit -m "Merged Diederik's file"
 git push
 
 git show origin/master
+
+
+
+```
+In [22]: from astropy.table import vstack, Table
+
+In [23]: diederiktable = Table.read('merged_table.ipac', format='ascii.ipac')
+
+In [24]: maintable = Table.read('main_merged_table.ipac', format='ascii.ipac')
+
+In [25]: newtable = vstack([maintable, diederiktable])
+
+In [26]: newtable.write('new_table.ipac', format='ascii.ipac')
+```
