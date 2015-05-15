@@ -1,6 +1,7 @@
 We can run our application on heroku!
 
 ```
+heroku create
 heroku ps:scale web=1
 heroku config:set GITHUB_PASSWORD=
 heroku logs
