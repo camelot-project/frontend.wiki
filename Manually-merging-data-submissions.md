@@ -32,7 +32,7 @@ git push
 git show origin/master
 ```
 
-
+Adam included this example python code to merge two existing tables.
 ```
 In [22]: from astropy.table import vstack, Table
 
