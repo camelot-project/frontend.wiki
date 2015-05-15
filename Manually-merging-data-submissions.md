@@ -7,6 +7,7 @@ cd database
 ```
 
  2. Get the most recent database file:
+
 ```
 git fetch
 ```
