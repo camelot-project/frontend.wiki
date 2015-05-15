@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+This home page is unnecessary.
