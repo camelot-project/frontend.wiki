@@ -1,12 +1,12 @@
 The following steps explain how to merge different data submissions to a single master file.
 
-1. Move to database folder:
+ 1. Move to database folder:
 
 ```
 cd database
 ```
 
-2. Get the most recent database file:
+ 2. Get the most recent database file:
 ```
 git fetch
 ```
