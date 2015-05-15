@@ -1,4 +1,5 @@
-Next major milestone = paper. Deadline = 1st August.
+Next major milestone = paper. Deadline = 1st September. Journal = MNRAS.
+
 Steps:
  1. Alpha testers 
      - ask for feedback by 1st June
