@@ -10,7 +10,7 @@ Steps:
  2. Beta testers (Jim to coordinate weekly status report on feedback)
     - send request 1st July
     - depending on alpha tester feedback, begin presenting this to wider community (e.g. Jim present this at IAU ~ mid August, Diederik talk in Heidelberg in July, Steve & Jim present in Zermatt.)
- 3. Implement code changes
+ 3. Implement code changes (everyone! will be assigned via github)
  4. Write paper
    - First draft, 1st of September
 
