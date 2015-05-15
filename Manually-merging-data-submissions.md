@@ -28,6 +28,21 @@ Checkout "branch name" -- in this example branch name is SteveLongmore_2015-05-1
 git checkout SteveLongmore_2015-05-14T16_46_20.661968
 ```
 
+```
+git checkout origin/master
+```
+
+Try and upload a file to the database. If you get an error message like the following
+```
+error: The following untracked working tree files would be overwritten by checkout:
+	merged_table.ipac
+Please move or remove them before you can switch branches.
+Aborting
+```
+
+remove the file "merge_table.ipac" and try again.
+
+
 Make sure your local copy is up to date
 ```
 git merge origin/master
