@@ -1,0 +1,1 @@
+Instructions for how to add data to the database through the heroku website.
