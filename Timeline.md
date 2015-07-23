@@ -15,5 +15,5 @@ Steps:
    - First draft, 1st of September
 
 Paper
- - unique selling point: new cummunity-curated database
+ - unique selling point: new community-curated database
  - outline some potential future science "use cases"
